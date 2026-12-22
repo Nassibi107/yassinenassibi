@@ -1,0 +1,39 @@
+:root {
+  /* Board */
+  --board: #242b28; /* under the board.jpg texture */
+  --frame: #7d5636; /* wooden frame around the page */
+  --ledge: #9a6d45; /* chalk ledge at the very bottom */
+
+  /* Chalk */
+  --white: #f4f1e6; /* main chalk, body text */
+  --yellow: #f7e08b; /* links, main button, highlights */
+  --pink: #f8afbc; /* hacking, errors */
+  --blue: #9fd3ee; /* data */
+  --green: #aedfa9; /* success */
+  --muted: #c9d2cb; /* secondary text */
+  --ink: #1f2623; /* text on a filled yellow button */
+  --rule: #7f8b84; /* dashed line above the shell prompt */
+
+  /* Type */
+  --font-body: 'Patrick Hand', cursive;
+  --font-title: 'Caveat', cursive;
+
+  /* Layout */
+  --content: 1160px;
+  --gutter: clamp(18px, 4vw, 48px);
+  --frame-width: clamp(8px, 1.4vw, 18px);
+  --section-gap: 112px;
+
+  /* Hand-drawn outlines. Alternate 1 and 2. */
+  --wobble-1: 255px 18px 225px 15px / 15px 225px 18px 255px;
+  --wobble-2: 18px 235px 20px 245px / 240px 16px 225px 18px;
+  --wobble-box: 30px 14px 34px 12px / 12px 34px 14px 30px;
+}
+
+/* Each piece of chalk sets --tone; components colour themselves with it. */
+.tone-white { --tone: var(--white); }
+.tone-yellow { --tone: var(--yellow); }
+.tone-pink { --tone: var(--pink); }
+.tone-blue { --tone: var(--blue); }
+.tone-green { --tone: var(--green); }
+.tone-muted { --tone: var(--muted); }

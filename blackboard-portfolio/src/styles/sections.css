@@ -1,0 +1,405 @@
+/* ---------------------------------------------------------------- header */
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0 32px;
+  padding: 18px 0;
+}
+
+.site-header a {
+  padding: 9px 0;
+  text-decoration: none;
+}
+
+.site-header__home {
+  color: var(--yellow);
+}
+
+.site-header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(16px, 3vw, 30px);
+}
+
+.site-header__nav a {
+  color: var(--white);
+}
+
+/* ------------------------------------------------------------------ hero */
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px 40px;
+  padding: 24px 0 88px;
+}
+
+.hero__text {
+  flex: 1.15 1 440px;
+  min-width: 0;
+}
+
+.hero__name {
+  --tilt: -2deg;
+  font-size: clamp(76px, 11vw, 144px);
+  line-height: 0.86;
+}
+
+.hero__underline {
+  max-width: 520px;
+  margin: 14px 0 26px;
+}
+
+.hero__intro {
+  margin: 0 0 30px;
+  max-width: 19em;
+  font-size: 33px;
+  line-height: 1.25;
+}
+
+.hero__side {
+  flex: 1 1 340px;
+  min-width: 0;
+}
+
+.hero__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--yellow);
+}
+
+.hero__note p {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.15;
+  transform: rotate(-4deg);
+}
+
+.hero__arrow {
+  flex: 0 0 130px;
+}
+
+.hero__portrait {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  margin: -34px auto 0;
+  -webkit-mask-image: linear-gradient(#000 84%, transparent 99%);
+  mask-image: linear-gradient(#000 84%, transparent 99%);
+}
+
+/* ------------------------------------------------------------------ work */
+
+.work {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 72px;
+  padding: 48px 0 var(--section-gap);
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 400px;
+  gap: 14px;
+  min-width: 0;
+}
+
+.project:nth-child(4n + 1) { --turn: -1deg; }
+.project:nth-child(4n + 2) { --turn: 1deg; }
+.project:nth-child(4n + 3) { --turn: 0.6deg; }
+.project:nth-child(4n + 4) { --turn: -0.6deg; }
+
+.project__sketch {
+  transform: rotate(var(--turn));
+}
+
+.project__name {
+  margin: 12px 0 0;
+  color: var(--tone);
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 1;
+}
+
+.project__text {
+  margin: 0;
+  font-size: 25px;
+  line-height: 1.35;
+}
+
+.project__stack,
+.project__link {
+  margin: 0;
+}
+
+.project__stack {
+  color: var(--muted);
+}
+
+/* ---------------------------------------------------------------- skills */
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+  padding: 40px 0 28px;
+  list-style: none;
+}
+
+.skill {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 28px;
+  padding: 13px 28px 15px;
+  border: 3px solid var(--tone);
+  border-radius: var(--wobble-1);
+  transform: rotate(var(--turn, 0deg));
+}
+
+.skill:nth-child(even) { border-radius: var(--wobble-2); }
+.skill:nth-child(6n + 2) { --turn: 0.4deg; }
+.skill:nth-child(6n + 3) { --turn: -0.5deg; }
+.skill:nth-child(6n + 4) { --turn: 0.3deg; }
+.skill:nth-child(6n + 5) { --turn: -0.3deg; }
+.skill:nth-child(6n + 6) { --turn: 0.4deg; }
+
+.skill__layer {
+  flex: 0 1 250px;
+  margin: 0;
+  color: var(--tone);
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 37px;
+  line-height: 1.15;
+}
+
+.skill__tools {
+  flex: 1 1 260px;
+  min-width: 0;
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+/* ------------------------------------------------------------ experience */
+
+.jobs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 44px 40px;
+  padding: 40px 0 44px;
+}
+
+.job {
+  flex: 1 1 270px;
+  min-width: 0;
+}
+
+.job__head {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.job__company {
+  margin: 0;
+  color: var(--tone);
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 1.1;
+}
+
+.job__arrow {
+  flex: 0 0 84px;
+  height: 42px;
+}
+
+.job__role {
+  margin: 6px 0 14px;
+  color: var(--muted);
+}
+
+.job__text {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.school-label {
+  color: var(--yellow);
+}
+
+/* ----------------------------------------------------------------- build */
+
+.build {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px 64px;
+  padding: 0 0 var(--section-gap);
+}
+
+.build__title {
+  flex: 1 1 340px;
+  min-width: 0;
+}
+
+.build__list {
+  display: flex;
+  flex-direction: column;
+  flex: 1.3 1 400px;
+  gap: 20px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.build__list li {
+  display: flex;
+  gap: 18px;
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+/* As tall as one line, so the tick sits in the middle of it. */
+.build__tick {
+  flex: 0 0 32px;
+  height: 1.25em;
+}
+
+.build__tick svg {
+  height: 100%;
+}
+
+/* ------------------------------------------------------------ hack shell */
+
+.hack {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 40px;
+}
+
+.hack__title {
+  flex: 1 1 380px;
+  min-width: 0;
+}
+
+.hack__intro {
+  margin: 18px 0 0;
+  max-width: 26em;
+  font-size: 26px;
+  line-height: 1.35;
+}
+
+.hack__lock {
+  flex: 0 0 112px;
+}
+
+/* --------------------------------------------------------------- contact */
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px 48px;
+  padding: 0 0 56px;
+}
+
+.contact__main {
+  flex: 1 1 440px;
+  min-width: 0;
+}
+
+.contact__text {
+  margin: 24px 0 30px;
+  max-width: 30em;
+  font-size: 28px;
+  line-height: 1.35;
+}
+
+.contact__details,
+.contact__cv {
+  margin: 34px 0 0;
+  font-size: 25px;
+}
+
+.contact__cv {
+  margin-top: 12px;
+}
+
+.contact__email {
+  overflow-wrap: anywhere;
+}
+
+/* Links inside a line of text: vertical padding on an inline box grows the
+   tap area to 44px without moving the text around it. */
+.contact__email,
+.contact__cv a,
+.project__link a {
+  padding-block: 7px;
+}
+
+.contact__side {
+  flex: 0 1 400px;
+  min-width: 0;
+}
+
+.qr-pair {
+  display: flex;
+  gap: 24px;
+}
+
+.qr {
+  flex: 1 1 0;
+  min-width: 0;
+  color: var(--tone);
+  text-decoration: none;
+  transform: rotate(-2deg);
+}
+
+.qr:nth-child(even) {
+  transform: rotate(1.6deg);
+}
+
+.qr:hover {
+  color: var(--tone);
+}
+
+.qr__label {
+  display: block;
+  margin: 0 0 10px;
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 1;
+}
+
+.contact__scan {
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: 25px;
+}
+
+/* Resting on the ledge. */
+.chalk-sticks {
+  max-width: 420px;
+  margin-bottom: -7px;
+}
+
+.ledge {
+  height: 18px;
+  background: var(--ledge);
+}

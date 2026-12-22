@@ -1,0 +1,198 @@
+/* ---------------------------------------------------------- chalk button */
+
+.chalk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 3px solid var(--tone);
+  background: transparent;
+  color: var(--tone);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.chalk-btn:hover {
+  color: var(--tone);
+}
+
+.chalk-btn--filled,
+.chalk-btn--filled:hover {
+  background: var(--tone);
+  color: var(--ink);
+}
+
+@media (hover: hover) {
+  .chalk-btn:hover {
+    transform: rotate(-1deg);
+  }
+}
+
+/* Calls to action */
+.chalk-btn--lg {
+  padding: 11px 28px;
+  font-size: 27px;
+  line-height: 1.2;
+}
+
+/* Simulation controls */
+.chalk-btn--md {
+  min-height: 48px;
+  padding: 0 22px;
+  font-size: 24px;
+}
+
+/* Shell shortcuts: grey outline, white chalk */
+.chalk-btn--sm {
+  min-height: 46px;
+  padding: 0 20px;
+  border-width: 2.5px;
+  color: var(--white);
+}
+
+.chalk-btn--sm:hover {
+  color: var(--white);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* ------------------------------------------------------------ simulation */
+
+.sim__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sim {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 48px;
+  padding: 32px 0 var(--section-gap);
+}
+
+.sim__board {
+  flex: 2 1 480px;
+  min-width: 0;
+}
+
+.sim__map {
+  position: relative;
+}
+
+.sim__dot {
+  position: absolute;
+  width: clamp(17px, 2vw, 26px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border: 3px solid var(--board);
+  border-radius: 50% 46% 54% 48%;
+  background: var(--yellow);
+  transition:
+    left 480ms ease-in-out,
+    top 480ms ease-in-out;
+}
+
+/* All lists share one grid cell; the hidden copies reserve the height. */
+.sim__trace {
+  display: grid;
+  align-items: start;
+  flex: 1 1 270px;
+  min-width: 0;
+}
+
+.sim__trace > * {
+  grid-area: 1 / 1;
+}
+
+.sim__steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 23px;
+  line-height: 1.35;
+}
+
+.sim__steps--ghost {
+  visibility: hidden;
+}
+
+.sim__steps li {
+  display: flex;
+  gap: 12px;
+  padding: 3px 0;
+  color: var(--tone);
+}
+
+.sim__where {
+  flex: 0 0 76px;
+}
+
+.sim__what {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ----------------------------------------------------------------- shell */
+
+.shell {
+  margin: 32px 0 var(--section-gap);
+  padding: clamp(18px, 3vw, 32px);
+  border: 3.5px solid var(--white);
+  border-radius: var(--wobble-box);
+  font-size: 23px;
+}
+
+.shell__screen {
+  height: 270px;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+
+.shell__line {
+  min-height: 1.4em;
+  color: var(--tone);
+  white-space: pre-wrap;
+}
+
+/* `help`: command and description in aligned columns */
+.shell__line--columns {
+  display: grid;
+  grid-template-columns: 4.6em 1fr;
+}
+
+.shell__prompt {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 2.5px dashed var(--rule);
+}
+
+.shell__label {
+  color: var(--green);
+  white-space: nowrap;
+}
+
+.shell__input {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 46px;
+  border: 0;
+  background: transparent;
+  color: var(--white);
+  font: inherit;
+}
+
+.shell__keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}

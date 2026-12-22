@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yassine Nassibi on the blackboard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Caveat';src:url(fonts/caveat.woff2) format('woff2');font-weight:400 700;font-display:block}
+@font-face{font-family:'Patrick Hand';src:url(fonts/patrick-hand.woff2) format('woff2');font-weight:400;font-display:block}
+body{margin:0;background:#242B28}
+.board{background-image:url(images/board.jpg);background-size:1000px}
+a{color:#F7E08B}a:hover{color:#FFFFFF}
+button{cursor:pointer}
+:focus-visible{outline:3px dashed #9FD3EE;outline-offset:5px}
+input::placeholder{color:#C9D2CB;opacity:1}
+@keyframes draw{from{stroke-dasharray:1 1;stroke-dashoffset:1}to{stroke-dasharray:1 1;stroke-dashoffset:0}}
+.go path[pathLength]{animation:draw 700ms ease-out backwards}
+@media (prefers-reduced-motion: reduce){*{transition:none !important;animation:none !important}}
+</style>
+</helmet>
+<svg aria-hidden="true" width="0" height="0" style="position: absolute"><defs><filter id="chalk" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4" result="n"></feTurbulence><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -5 3.7" result="g"></feColorMatrix><feComposite in="SourceGraphic" in2="g" operator="in" result="c"></feComposite><feDisplacementMap in="c" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg>
+<div class="board" style="box-sizing: border-box; min-height: 100%; background-color: #242B28; color: #F4F1E6; border: clamp(8px, 1.4vw, 18px) solid #7D5636; font-family: 'Patrick Hand', cursive; font-size: 22px; line-height: 1.4">
+
+<header style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 32px; padding: 18px 0">
+<a href="#top" style="color: #F7E08B; text-decoration: none; padding: 9px 0">yassine@1337</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 3vw, 30px)"><a href="#work" style="color: #F4F1E6; text-decoration: none; padding: 9px 0">Work</a><a href="#skills" style="color: #F4F1E6; text-decoration: none; padding: 9px 0">Skills</a><a href="#experience" style="color: #F4F1E6; text-decoration: none; padding: 9px 0">Experience</a><a href="#contact" style="color: #F4F1E6; text-decoration: none; padding: 9px 0">Contact</a></nav>
+</div></header>
+
+<section id="top" style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 40px; padding: 24px 0 88px">
+<div style="flex: 1.15 1 440px; min-width: 0">
+<h1 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(76px, 11vw, 144px); line-height: 0.86; transform: rotate(-2deg); transform-origin: left center; filter: url(#chalk)">Yassine Nassibi</h1>
+<div style="margin: 14px 0 26px"><!-- sketches/underline.svg --></div>
+<p style="margin: 0 0 30px; max-width: 19em; font-size: 33px; line-height: 1.25">Software engineer. I design the system, write the code, then try to break it.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="mailto:my.yassinenassibi@gmail.com?subject=New%20project" style="display: inline-block; background: #F7E08B; color: #1F2623; border: 3px solid #F7E08B; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; padding: 11px 28px; font-size: 27px; line-height: 1.2; text-decoration: none">Start a project</a><a href="mailto:my.yassinenassibi@gmail.com?subject=Job%20opportunity" style="display: inline-block; color: #F4F1E6; border: 3px solid #F4F1E6; border-radius: 255px 18px 225px 15px / 15px 225px 18px 255px; padding: 11px 28px; font-size: 27px; line-height: 1.2; text-decoration: none">Offer me a job</a></div>
+</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<div style="display: flex; align-items: flex-start; gap: 10px; color: #F7E08B"><p style="margin: 0; font-size: 28px; line-height: 1.15; transform: rotate(-4deg)">me, trained<br>at 1337</p><!-- sketches/arrow-to-portrait.svg --></div>
+<img src="images/chalk-portrait.png" alt="Chalk portrait of Yassine Nassibi" style="display: block; width: 100%; max-width: 480px; height: auto; margin: -34px auto 0; -webkit-mask-image: linear-gradient(#000 84%, transparent 99%); mask-image: linear-gradient(#000 84%, transparent 99%)">
+</div>
+</div>
+</section>
+
+<section id="system" style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)">
+<h2 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(50px, 6.6vw, 84px); line-height: 1; color: #F4F1E6; transform: rotate(-1deg); transform-origin: left center; filter: url(#chalk)">How my apps work inside</h2>
+<p style="margin: 18px 0 26px; max-width: 34em; font-size: 26px; line-height: 1.35">This is Jooga, my football booking app, as a simplified simulation. Press a button and follow the yellow dot.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><button type="button" onClick="{{ runBook }}" aria-pressed="{{ isBook }}" style="min-height: 48px; padding: 0 22px; border: 3px solid #AEDFA9; border-radius: 255px 18px 225px 15px / 15px 225px 18px 255px; background: transparent; color: #AEDFA9; font: inherit; font-size: 24px">Book a pitch</button><button type="button" onClick="{{ runCrash }}" aria-pressed="{{ isCrash }}" style="min-height: 48px; padding: 0 22px; border: 3px solid #F7E08B; border-radius: 255px 18px 225px 15px / 15px 225px 18px 255px; background: transparent; color: #F7E08B; font: inherit; font-size: 24px">Crash the worker</button><button type="button" onClick="{{ runAttack }}" aria-pressed="{{ isAttack }}" style="min-height: 48px; padding: 0 22px; border: 3px solid #F8AFBC; border-radius: 255px 18px 225px 15px / 15px 225px 18px 255px; background: transparent; color: #F8AFBC; font: inherit; font-size: 24px">Try SQL injection</button></div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px 48px; padding: 32px 0 112px">
+<div style="flex: 2 1 480px; min-width: 0"><div style="position: relative"><!-- sketches/system-map.svg -->
+<div aria-hidden="true" style="position: absolute; left: {{ px }}; top: {{ py }}; width: clamp(17px, 2vw, 26px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50% 46% 54% 48%; background: #F7E08B; border: 3px solid #242B28; transition: left 480ms ease-in-out, top 480ms ease-in-out"></div></div></div>
+<ol aria-label="What happens" style="flex: 1 1 270px; min-width: 0; margin: 0; padding: 0; list-style: none; min-height: 372px; font-size: 23px; line-height: 1.35">
+<sc-for list="{{ trace }}" as="row" hint-placeholder-count="8"><li style="display: flex; gap: 12px; padding: 3px 0; color: {{ row.color }}"><span style="flex: 0 0 76px">{{ row.where }}</span><span style="min-width: 0; overflow-wrap: anywhere">{{ row.text }}</span></li></sc-for>
+</ol>
+</div>
+</section>
+
+<section id="work" style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)">
+<h2 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(50px, 6.6vw, 84px); line-height: 1; color: #F7E08B; transform: rotate(-1.5deg); transform-origin: left center; filter: url(#chalk)">Things I've built</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 72px 72px; padding: 48px 0 112px">
+<article style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="transform: rotate(-1deg)"><!-- sketches/jooga-pitch.svg --></div>
+<h3 style="margin: 12px 0 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 50px; line-height: 1; color: #9FD3EE">Jooga</h3>
+<p style="margin: 0; font-size: 25px; line-height: 1.35">Find a football pitch, book it, invite your team and split the cost.</p>
+<p style="margin: 0; color: #C9D2CB">NestJS, Prisma, PostGIS, Redis, BullMQ, Socket.IO, Stripe</p>
+</article>
+<article style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="transform: rotate(1deg)"><!-- sketches/sayarati-car.svg --></div>
+<h3 style="margin: 12px 0 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 50px; line-height: 1; color: #F8AFBC">Sayarati</h3>
+<p style="margin: 0; font-size: 25px; line-height: 1.35">A marketplace to buy, sell and trade vehicles, with expert advice.</p>
+<p style="margin: 0; color: #C9D2CB">Next.js, Fastify, PostgreSQL, Sequelize</p>
+</article>
+<article style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="transform: rotate(0.6deg)"><!-- sketches/oussobody-deodorant.svg --></div>
+<h3 style="margin: 12px 0 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 50px; line-height: 1; color: #AEDFA9">Oussobody</h3>
+<p style="margin: 0; font-size: 25px; line-height: 1.35">An online store for a 100% natural deodorant brand.</p>
+<p style="margin: 0; color: #C9D2CB">React, Express, PostgreSQL</p>
+</article>
+<article style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="transform: rotate(-0.6deg)"><!-- sketches/azirm-parcels.svg --></div>
+<h3 style="margin: 12px 0 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 50px; line-height: 1; color: #F7E08B">Azirm Foundation Canada</h3>
+<p style="margin: 0; font-size: 25px; line-height: 1.35">An admin dashboard connected to Canada Post and Square.</p>
+<p style="margin: 0; color: #C9D2CB">React, Express, PostgreSQL</p>
+</article>
+</div>
+</section>
+
+<section id="skills" style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)">
+<h2 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(50px, 6.6vw, 84px); line-height: 1; color: #F4F1E6; transform: rotate(-1deg); transform-origin: left center; filter: url(#chalk)">Skills, from screen to server</h2>
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 40px 0 28px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 28px; border: 3px solid #F4F1E6; border-radius: 255px 18px 225px 15px / 15px 225px 18px 255px; padding: 13px 28px 15px; transform: rotate(0deg)"><h3 style="margin: 0; flex: 0 1 250px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 37px; line-height: 1.15; color: #F4F1E6">Interface</h3><p style="margin: 0; flex: 1 1 260px; min-width: 0; font-size: 24px; line-height: 1.35">React, Next.js, Redux Toolkit, Material UI, Tailwind CSS, Bootstrap</p></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 28px; border: 3px solid #F7E08B; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; padding: 13px 28px 15px; transform: rotate(0.4deg)"><h3 style="margin: 0; flex: 0 1 250px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 37px; line-height: 1.15; color: #F7E08B">API</h3><p style="margin: 0; flex: 1 1 260px; min-width: 0; font-size: 24px; line-height: 1.35">Node.js, NestJS, Express, Fastify, REST, Prisma, Sequelize, Stripe</p></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 28px; border: 3px solid #F8AFBC; border-radius: 255px 18px 225px 15px / 15px 225px 18px 255px; padding: 13px 28px 15px; transform: rotate(-0.5deg)"><h3 style="margin: 0; flex: 0 1 250px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 37px; line-height: 1.15; color: #F8AFBC">Jobs and real time</h3><p style="margin: 0; flex: 1 1 260px; min-width: 0; font-size: 24px; line-height: 1.35">BullMQ, Redis, Socket.IO</p></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 28px; border: 3px solid #9FD3EE; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; padding: 13px 28px 15px; transform: rotate(0.3deg)"><h3 style="margin: 0; flex: 0 1 250px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 37px; line-height: 1.15; color: #9FD3EE">Data</h3><p style="margin: 0; flex: 1 1 260px; min-width: 0; font-size: 24px; line-height: 1.35">PostgreSQL, PostGIS, MongoDB</p></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 28px; border: 3px solid #AEDFA9; border-radius: 255px 18px 225px 15px / 15px 225px 18px 255px; padding: 13px 28px 15px; transform: rotate(-0.3deg)"><h3 style="margin: 0; flex: 0 1 250px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 37px; line-height: 1.15; color: #AEDFA9">Infrastructure</h3><p style="margin: 0; flex: 1 1 260px; min-width: 0; font-size: 24px; line-height: 1.35">Docker, Kubernetes (K3s), Argo CD, Linux, Git, AWS Cloud Fundamentals</p></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 28px; border: 3px solid #F4F1E6; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; padding: 13px 28px 15px; transform: rotate(0.4deg)"><h3 style="margin: 0; flex: 0 1 250px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 37px; line-height: 1.15; color: #F4F1E6">Low level</h3><p style="margin: 0; flex: 1 1 260px; min-width: 0; font-size: 24px; line-height: 1.35">C and C++: a Bash-like shell, an IRC server, a raycasting game</p></div>
+</div>
+<p style="margin: 0 0 112px; max-width: 38em; font-size: 24px">I write TypeScript, JavaScript, Python, C and C++, test with Jest and Supertest, and connect AI models and services to web apps.</p>
+</section>
+
+<section id="experience" style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)">
+<h2 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(50px, 6.6vw, 84px); line-height: 1; color: #F8AFBC; transform: rotate(-1.5deg); transform-origin: left center; filter: url(#chalk)">Experience</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 44px 40px; padding: 40px 0 44px">
+<article style="flex: 1 1 270px; min-width: 0"><div style="display: flex; align-items: center; gap: 20px"><h3 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 50px; line-height: 1.1; color: #F7E08B">NovaCode</h3><div aria-hidden="true" style="height: 42px"><!-- sketches/arrow-next.svg --></div></div><p style="margin: 6px 0 14px; color: #C9D2CB">Full stack developer, 7 months<br>On-site, Khouribga</p><p style="margin: 0; font-size: 24px; line-height: 1.35">Features from frontend to backend in a small startup team, with React, Redux and Material UI.</p></article>
+<article style="flex: 1 1 270px; min-width: 0"><div style="display: flex; align-items: center; gap: 20px"><h3 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 50px; line-height: 1.1; color: #F8AFBC">Axis</h3><div aria-hidden="true" style="height: 42px"><!-- sketches/arrow-next.svg --></div></div><p style="margin: 6px 0 14px; color: #C9D2CB">Software engineer intern<br>Formerly LeetSolutions</p><p style="margin: 0; font-size: 24px; line-height: 1.35">Background jobs with BullMQ and Redis, PostgreSQL schemas and Docker for OCP's fleet management system.</p></article>
+<article style="flex: 1 1 270px; min-width: 0"><div style="display: flex; align-items: center; gap: 20px"><h3 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 50px; line-height: 1.1; color: #AEDFA9">OCP SPS</h3><div aria-hidden="true" style="height: 42px"></div></div><p style="margin: 6px 0 14px; color: #C9D2CB">Full stack engineer, 6 months<br>Remote, Casablanca</p><p style="margin: 0; font-size: 24px; line-height: 1.35">Full stack apps with NestJS and React, and AI models that automate repetitive tasks.</p></article>
+</div>
+<p style="margin: 0 0 112px; max-width: 38em; font-size: 24px; line-height: 1.4"><span style="color: #F7E08B">School:</span> 1337, part of the 42 Network, 2023 to 2026, level 15.25. Before that, a diploma in full stack development, 2021 to 2023.</p>
+</section>
+
+<section id="build" style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)">
+<div style="display: flex; flex-wrap: wrap; gap: 36px 64px; padding: 0 0 112px">
+<div style="flex: 1 1 340px; min-width: 0"><h2 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(50px, 6.6vw, 84px); line-height: 1; color: #AEDFA9; transform: rotate(-1deg); transform-origin: left center; filter: url(#chalk)">What I can build for you</h2></div>
+<ul style="flex: 1.3 1 400px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 20px">
+<li style="display: flex; gap: 18px; font-size: 32px; line-height: 1.25"><!-- sketches/tick.svg --><span>Booking platforms and marketplaces</span></li>
+<li style="display: flex; gap: 18px; font-size: 32px; line-height: 1.25"><!-- sketches/tick.svg --><span>Online stores</span></li>
+<li style="display: flex; gap: 18px; font-size: 32px; line-height: 1.25"><!-- sketches/tick.svg --><span>Dashboards connected to your tools</span></li>
+<li style="display: flex; gap: 18px; font-size: 32px; line-height: 1.25"><!-- sketches/tick.svg --><span>APIs and backends</span></li>
+<li style="display: flex; gap: 18px; font-size: 32px; line-height: 1.25"><!-- sketches/tick.svg --><span>AI features that save you time</span></li>
+</ul>
+</div>
+</section>
+
+<section id="shell" style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 40px">
+<div style="flex: 1 1 380px; min-width: 0"><h2 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(50px, 6.6vw, 84px); line-height: 1; color: #F8AFBC; transform: rotate(-1.5deg); transform-origin: left center; filter: url(#chalk)">Can you hack it?</h2><p style="margin: 18px 0 0; max-width: 26em; font-size: 26px; line-height: 1.35">This shell works, and one file in it is encrypted. Find it and crack it.</p></div>
+<!-- sketches/lock.svg -->
+</div>
+<div style="margin: 32px 0 112px; border: 3.5px solid #F4F1E6; border-radius: 30px 14px 34px 12px / 12px 34px 14px 30px; padding: clamp(18px, 3vw, 32px); font-size: 23px">
+<div ref="{{ screenRef }}" role="log" aria-label="Shell output" tabindex="0" style="height: 270px; overflow-y: auto; overflow-wrap: anywhere">
+<sc-for list="{{ lines }}" as="line" hint-placeholder-count="4"><div style="color: {{ line.color }}; white-space: pre-wrap; min-height: 1.4em">{{ line.text }}</div></sc-for>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; border-top: 2.5px dashed #7F8B84; margin-top: 16px; padding-top: 12px">
+<label for="cmd" style="color: #AEDFA9; white-space: nowrap">guest@yassine $</label>
+<input id="cmd" type="text" value="{{ cmd }}" onChange="{{ onCmd }}" onKeyDown="{{ onKey }}" placeholder="help" autocomplete="off" autocapitalize="none" spellcheck="false" style="flex: 1 1 0; min-width: 0; height: 46px; border: 0; background: transparent; color: #F4F1E6; font: inherit">
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px"><button type="button" onClick="{{ runHelp }}" style="min-height: 46px; padding: 0 20px; border: 2.5px solid #C9D2CB; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; background: transparent; color: #F4F1E6; font: inherit">help</button><button type="button" onClick="{{ runWhoami }}" style="min-height: 46px; padding: 0 20px; border: 2.5px solid #C9D2CB; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; background: transparent; color: #F4F1E6; font: inherit">whoami</button><button type="button" onClick="{{ runLs }}" style="min-height: 46px; padding: 0 20px; border: 2.5px solid #C9D2CB; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; background: transparent; color: #F4F1E6; font: inherit">ls</button><button type="button" onClick="{{ runHire }}" style="min-height: 46px; padding: 0 20px; border: 2.5px solid #C9D2CB; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; background: transparent; color: #F4F1E6; font: inherit">sudo hire yassine</button></div>
+</div>
+</section>
+
+<section id="contact" style="max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 48px; padding: 0 0 56px">
+<div style="flex: 1 1 440px; min-width: 0">
+<h2 style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(50px, 6.6vw, 84px); line-height: 1; color: #F7E08B; transform: rotate(-1.5deg); transform-origin: left center; filter: url(#chalk)">Tell me what you need.</h2>
+<p style="margin: 24px 0 30px; max-width: 30em; font-size: 28px; line-height: 1.35">For a project, send what you want to build, who it is for and when you need it. For a job, send the role and the stack.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="mailto:my.yassinenassibi@gmail.com?subject=New%20project" style="display: inline-block; background: #F7E08B; color: #1F2623; border: 3px solid #F7E08B; border-radius: 18px 235px 20px 245px / 240px 16px 225px 18px; padding: 11px 28px; font-size: 27px; line-height: 1.2; text-decoration: none">Start a project</a><a href="mailto:my.yassinenassibi@gmail.com?subject=Job%20opportunity" style="display: inline-block; color: #F4F1E6; border: 3px solid #F4F1E6; border-radius: 255px 18px 225px 15px / 15px 225px 18px 255px; padding: 11px 28px; font-size: 27px; line-height: 1.2; text-decoration: none">Offer me a job</a></div>
+<p style="margin: 34px 0 0; font-size: 25px"><a href="mailto:my.yassinenassibi@gmail.com" style="overflow-wrap: anywhere">my.yassinenassibi@gmail.com</a><br>Khouribga, Morocco. Arabic, French and English.</p>
+</div>
+<div style="flex: 0 1 400px; min-width: 0">
+<div style="display: flex; gap: 24px">
+<a href="https://www.linkedin.com/in/yassine-nassibi-09a660252/" target="_blank" rel="noopener" style="flex: 1 1 0; min-width: 0; color: #F4F1E6; text-decoration: none; transform: rotate(-2deg)"><span style="display: block; margin: 0 0 10px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 42px; line-height: 1">LinkedIn</span><!-- sketches/qr-linkedin.svg --></a>
+<a href="https://github.com/Nassibi107" target="_blank" rel="noopener" style="flex: 1 1 0; min-width: 0; color: #F7E08B; text-decoration: none; transform: rotate(1.6deg)"><span style="display: block; margin: 0 0 10px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 42px; line-height: 1">GitHub</span><!-- sketches/qr-github.svg --></a>
+</div>
+<p style="margin: 22px 0 0; font-size: 25px; color: #C9D2CB">Scan with your phone, or just tap.</p>
+</div>
+</div>
+<div style="margin-bottom: -7px"><!-- sketches/chalk-sticks.svg --></div>
+</section>
+<div aria-hidden="true" style="height: 18px; background: #9A6D45"></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":6300}}'>
+const OK = '#AEDFA9', INFO = '#F4F1E6', DATA = '#9FD3EE', WARN = '#F7E08B', BAD = '#F8AFBC';
+const POS = { browser: ['2.8%', '19.3%'], api: ['38.3%', '19.3%'], db: ['75.0%', '20.0%'], queue: ['39.1%', '51.7%'], socket: ['2.8%', '76.4%'], worker: ['38.3%', '76.4%'], stripe: ['75.0%', '76.4%'] };
+const FLOWS = {
+  book: [
+    ['browser', 'POST /matches', INFO],
+    ['api', 'Input valid, player signed in', INFO],
+    ['db', 'Slot reserved', DATA],
+    ['api', 'Add job: split the cost', INFO],
+    ['queue', 'Job waiting', WARN],
+    ['worker', 'Job picked up', OK],
+    ['stripe', 'Payment created', OK],
+    ['worker', 'Job done', OK],
+    ['socket', 'Tell every player', DATA],
+    ['browser', 'Match confirmed', OK]
+  ],
+  crash: [
+    ['browser', 'POST /matches', INFO],
+    ['api', 'Input valid, player signed in', INFO],
+    ['db', 'Slot reserved', DATA],
+    ['api', 'Add job: split the cost', INFO],
+    ['queue', 'Worker is down, job stays safe', BAD, true],
+    ['queue', 'Retry with backoff', WARN, true],
+    ['worker', 'Back up, job picked up', OK],
+    ['stripe', 'Payment created once', OK],
+    ['worker', 'Job done, nothing lost', OK]
+  ],
+  attack: [
+    ['browser', "GET /pitches?city=' OR 1=1 --", BAD],
+    ['api', 'Validation rejects the input', WARN],
+    ['browser', '400 Bad Request', BAD],
+    ['browser', "Same trick, encoded: %27%20OR%201%3D1", BAD],
+    ['api', 'Rejected again', WARN],
+    ['browser', '400. The database never saw it', OK]
+  ]
+};
+const DIM = '#C9D2CB', TEXT = '#F4F1E6';
+const COMMANDS = {
+  help: [['whoami    who I am', TEXT], ['stack     what I use', TEXT], ['ls        list files', TEXT], ['cat FILE  read a file', TEXT], ['submit    send the decrypted flag', TEXT], ['clear     clean the screen', TEXT]],
+  whoami: [['Yassine Nassibi, software engineer from Khouribga, Morocco.', TEXT], ['1337 / 42 Network, level 15.25.', TEXT]],
+  stack: [['TypeScript, Node.js, NestJS, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes', TEXT]],
+  ls: [['about.txt  contact.txt  flag.enc', INFO]],
+  cat: [['Which file? Try: cat about.txt', WARN]],
+  'cat about.txt': [['I like knowing what happens under the button: the queue, the socket, the container.', TEXT]],
+  'cat contact.txt': [['my.yassinenassibi@gmail.com', TEXT], ['linkedin.com/in/yassine-nassibi-09a660252', TEXT], ['github.com/Nassibi107', TEXT]],
+  'cat flag.enc': [['xubhevotn', BAD], ['Hint: Caesar would turn it 13 steps. Then: submit YOUR_ANSWER', DIM]],
+  submit: [['Submit what? Try: submit YOUR_ANSWER', WARN]],
+  'submit <rot13 of xubhevotn>': [['Flag captured. That is where I live and code.', OK], ['Email me with the subject "1337" and tell me how you solved it.', OK]],
+  'sudo hire yassine': [['Permission granted.', OK], ['Next step: my.yassinenassibi@gmail.com', OK]]
+};
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { flow: 'book', step: FLOWS.book.length - 1, cmd: '', lines: [{ text: 'Welcome. Type a command, or use the buttons below.', color: DIM }, { text: '$ whoami', color: DIM }].concat(COMMANDS.whoami.map((o) => ({ text: o[0], color: o[1] }))) };
+    this.screenRef = (el) => { this.screen = el; };
+  }
+  componentDidMount() {
+    // Each sketch is drawn stroke by stroke when it scrolls into view.
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+    this.io = new IntersectionObserver((seen) => seen.forEach((e) => {
+      if (!e.isIntersecting) return;
+      this.io.unobserve(e.target);
+      const strokes = e.target.querySelectorAll('path[pathLength]');
+      strokes.forEach((p, i) => { p.style.animationDelay = Math.round(i * Math.min(60, 1800 / strokes.length)) + 'ms'; });
+      e.target.classList.add('go');
+    }), { threshold: 0.12 });
+    document.querySelectorAll('[data-sketch]').forEach((s) => this.io.observe(s));
+  }
+  componentWillUnmount() { clearTimeout(this.timer); if (this.io) this.io.disconnect(); }
+  play(flow) {
+    clearTimeout(this.timer);
+    const last = FLOWS[flow].length - 1;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { this.setState({ flow, step: last }); return; }
+    this.setState({ flow, step: 0 });
+    const next = (i) => {
+      if (i > last) return;
+      this.timer = setTimeout(() => { this.setState({ step: i }); next(i + 1); }, 750);
+    };
+    next(1);
+  }
+  exec(raw) {
+    const cmd = raw.trim().replace(/\s+/g, ' ');
+    if (!cmd) return;
+    const key = cmd.toLowerCase();
+    if (key === 'clear') { this.setState({ lines: [], cmd: '' }); return; }
+    let out = Object.prototype.hasOwnProperty.call(COMMANDS, key) ? COMMANDS[key] : null;
+    if (!out && key.startsWith('submit ')) out = [['Wrong flag. Read flag.enc again.', BAD]];
+    if (!out && key.startsWith('cat ')) out = [['No such file. Type ls to see what is here.', BAD]];
+    if (!out) out = [['Command not found. Type help to see the list.', BAD]];
+    const added = [{ text: '$ ' + cmd, color: DIM }].concat(out.map((o) => ({ text: o[0], color: o[1] })));
+    this.setState((s) => ({ cmd: '', lines: s.lines.concat(added).slice(-80) }), () => { if (this.screen) this.screen.scrollTop = this.screen.scrollHeight; });
+  }
+  renderVals() {
+    const { flow, step, lines, cmd } = this.state;
+    const steps = FLOWS[flow];
+    const now = steps[step];
+    return {
+      px: POS[now[0]][0], py: POS[now[0]][1], packetColor: now[2],
+      trace: steps.slice(0, step + 1).map((s) => ({ where: s[0], text: s[1], color: s[2] })),
+      isBook: flow === 'book', isCrash: flow === 'crash', isAttack: flow === 'attack',
+      runBook: () => this.play('book'), runCrash: () => this.play('crash'), runAttack: () => this.play('attack'),
+      lines, cmd, screenRef: this.screenRef,
+      onCmd: (e) => this.setState({ cmd: e.target.value }),
+      onKey: (e) => { if (e.key === 'Enter') this.exec(this.state.cmd); },
+      runHelp: () => this.exec('help'), runWhoami: () => this.exec('whoami'), runLs: () => this.exec('ls'), runHire: () => this.exec('sudo hire yassine')
+    };
+  }
+}
+</script>
+</body>
+</html>
