@@ -351,5 +351,43 @@ export const contact = {
     { label: 'GitHub', tone: 'yellow', href: links.github, sketch: qrGithub },
   ] satisfies { label: string; tone: Tone; href: string; sketch: string }[],
   scanNote: 'Scan with your phone, or just tap.',
-  chalkSticks,
+};
+
+/** Resting on the wooden ledge, under every section and on the wiped board. */
+export const ledge = { chalkSticks };
+
+/* ------------------------------------------------------------- self-erase */
+
+const eraseSeconds = 40;
+
+/**
+ * A countdown starts when the page opens. At zero the board wipes itself and
+ * only the "Call admin" screen is left.
+ */
+export const selfErase = {
+  seconds: eraseSeconds,
+  /** Shows an "abort" button that stops the countdown. Set to false to remove it. */
+  abortable: true,
+  label: 'Self-erase in',
+  abort: 'abort',
+  /** Read by screen readers after "abort". */
+  abortHint: 'the countdown and keep the board',
+  aborted: 'Self-erase aborted.',
+  intro: `This board erases itself in ${eraseSeconds} seconds.`,
+  introAbort: 'Press abort to keep it.',
+  warning: '10 seconds left before the board erases itself.',
+  erasing: 'Time is up. The board is being erased.',
+  command: 'sudo rm -rf /board',
+  progress: 'wiping board…',
+  done: 'board wiped.',
+};
+
+/** The WhatsApp number appears only on the wiped board, never in the prerendered page. */
+const whatsappNumber = '+212653309066';
+
+export const callAdmin = {
+  log: 'Board wiped. Guest session expired.',
+  title: 'Call admin',
+  whatsapp: { label: 'WhatsApp', href: `https://wa.me/${whatsappNumber.replace(/\D/g, '')}` },
+  email: { label: 'Email', href: mailto('Call admin') },
 };

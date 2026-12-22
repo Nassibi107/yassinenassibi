@@ -155,3 +155,9 @@ input::placeholder {
     animation: none !important;
   }
 }
+
+/* While the board wipes itself, the page stays still. */
+html.no-scroll {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}

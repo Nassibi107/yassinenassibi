@@ -32,6 +32,8 @@ should not need to touch them to change words.
 | "What I can build for you" | `build.items` |
 | Shell commands and replies | `shell.commands` and the messages under it |
 | Contact text, location, QR labels | `contact` |
+| Self-erase timer and its texts | `selfErase` |
+| "Call admin" screen, WhatsApp number | `callAdmin` and `whatsappNumber` |
 
 Colours are chalk names: `white`, `yellow`, `pink`, `blue`, `green` or `muted`.
 
@@ -53,6 +55,22 @@ an entry to `work.projects`. The tilt of each sketch repeats every four projects
 `flag.enc` holds `flagCipher` in `data.ts`. `submit` checks `rot13(input) === flagCipher`, so
 the answer is never written in plain text. Keep it that way in code, comments and tests.
 
+### Self-erase
+
+A 40-second timer starts when the page opens. At zero, the board wipes itself: a short glitch,
+`sudo rm -rf /board` types itself, and a chalk eraser sweeps the screen. Only "Call admin" is
+left, with a WhatsApp button and an Email button.
+
+- **Length:** `eraseSeconds`, just above `selfErase`. Time only runs while the tab is visible.
+- **Abort button:** `selfErase.abortable`. It lets visitors stop the timer and keep reading, and
+  accessibility rules expect a way to stop a time limit that removes content. Set it to `false`
+  to remove the button.
+- **WhatsApp number:** `whatsappNumber`. It is only shown after the wipe and is not in the
+  prerendered HTML, but it is in the JavaScript bundle, so anyone reading the source can find it.
+- **Reduced motion:** visitors who ask for less motion get "Call admin" straight away, with no
+  animation.
+- **Seeing it again:** reload the page.
+
 ### QR codes
 
 `src/assets/sketches/qr-linkedin.svg` and `qr-github.svg` encode the two profile URLs. If a URL
@@ -61,13 +79,15 @@ changes, the QR code must be regenerated too, or it will still open the old page
 ## How it is built
 
 - `src/data.ts`: all text and links.
-- `src/sections/`: one component per section, in page order.
+- `src/sections/`: one component per section, in page order, plus `CallAdmin` for the wiped board.
 - `src/components/`:
   - `ChalkFilter`: the SVG filter that makes headings and strokes grainy, rendered once.
   - `Sketch`: inlines an SVG and draws it stroke by stroke when it scrolls into view.
   - `ChalkButton`: the hand-drawn buttons.
   - `SystemMap`: the Jooga simulation.
   - `Shell`: the terminal and the hidden flag.
+  - `Countdown`: the self-erase timer.
+  - `BoardWipe`: the glitch, the eraser and the chalk dust, drawn on a canvas over the page.
 - `src/lib/shell.ts`: what each shell command prints, kept apart so it can be tested.
 - `src/styles/`: plain CSS. The colours and sizes are custom properties in `tokens.css`.
 - `src/assets/`: copied from `design/`. Use the files as they are.

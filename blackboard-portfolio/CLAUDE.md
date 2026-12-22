@@ -267,6 +267,17 @@ It opens with "Welcome. Type a command, or use the buttons below." followed by t
 - **Never write the answer in plain text** in the code, comments or tests. Check it with `rot13(input) === 'xubhevotn'`.
 - Print input as text, never as HTML. Look commands up in a `Map`, so typing `constructor` returns "Command not found".
 
+## Self-erase
+
+Added at Yassine's request on 2026-12-22.
+
+- A chalk timer, `Self-erase in 00:40`, is fixed in the bottom-right corner from page load. It only counts while the tab is visible. Under 10 seconds it blinks.
+- It has an **abort** button that stops the countdown, for visitors still reading and for accessibility (WCAG 2.2.1). `selfErase.abortable` in `data.ts` turns it off.
+- At zero: a short glitch, `guest@yassine $ sudo rm -rf /board` types itself, then a chalk eraser sweeps the board on its own, row by row, dropping chalk dust, with a `wiping board… 42%` line. The last chalk ghosts fade, and the overlay lifts.
+- What is left: the ledge, the chalk sticks, and a "Call admin" screen with only two buttons: **WhatsApp** (`https://wa.me/212653309066`) and **Email** (subject "Call admin").
+- With `prefers-reduced-motion: reduce`, it skips the animation and shows "Call admin" directly.
+- The countdown and the WhatsApp number are not in the prerendered HTML.
+
 ## Motion
 
 Each sketch draws itself once, stroke by stroke, when it scrolls into view:
@@ -298,7 +309,7 @@ Each sketch draws itself once, stroke by stroke, when it scrolls into view:
 ## Content rules
 
 - Do not invent numbers, client quotes, dates, links or results. If something is missing, ask Yassine.
-- Do not add his phone number. The site is public.
+- His WhatsApp number (+212653309066) appears only on the "Call admin" screen shown after the board erases itself: Yassine asked for it on 2026-12-22. Do not add it, or any other phone number, anywhere else. The site is public.
 - Do not add links on the projects until he gives them. Prepare an optional `url` field in `data.ts` that shows nothing when empty. Do the same for a CV download.
 
 ## Done when

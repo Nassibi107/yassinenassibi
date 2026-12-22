@@ -403,3 +403,80 @@
   height: 18px;
   background: var(--ledge);
 }
+
+/* ------------------------------------------------------------ call admin */
+
+/* On the wiped board, "Call admin" fills the space above the ledge. */
+.board.is-wiped {
+  display: flex;
+  flex-direction: column;
+}
+
+.call-admin {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  padding: 64px 0;
+}
+
+.call-admin__inner {
+  text-align: center;
+}
+
+.call-admin__log {
+  margin: 0;
+  color: var(--muted);
+  font-size: 24px;
+}
+
+.call-admin__prompt {
+  color: var(--green);
+}
+
+.call-admin__log--alert {
+  color: var(--pink);
+}
+
+.call-admin__title {
+  --tilt: -2deg;
+  margin: 28px 0 40px;
+  color: var(--yellow);
+  font-size: clamp(76px, 11vw, 144px);
+  line-height: 0.9;
+  transform-origin: center;
+}
+
+.call-admin__title:focus {
+  outline: none;
+}
+
+.call-admin__actions {
+  justify-content: center;
+}
+
+/* Written on the clean board once the overlay has faded. */
+.call-admin__inner > * {
+  animation: chalk-in 600ms steps(16, end) backwards;
+}
+
+.call-admin__inner > :nth-child(1) { animation-delay: 1300ms; }
+.call-admin__inner > :nth-child(2) { animation-delay: 1900ms; }
+.call-admin__inner > :nth-child(3) { animation: chalk-in 900ms ease-out 2500ms backwards; }
+.call-admin__inner > :nth-child(4) { animation: rise 600ms ease-out 3300ms backwards; }
+
+@keyframes chalk-in {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}

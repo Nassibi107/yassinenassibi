@@ -38,7 +38,6 @@ export function Contact() {
           <p className="contact__scan">{contact.scanNote}</p>
         </div>
       </div>
-      <Sketch svg={contact.chalkSticks} className="chalk-sticks" />
     </section>
   );
 }
